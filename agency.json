@@ -1,0 +1,21 @@
+{
+  "dotcraft_agency": 1,
+  "name": "Milwaukee",
+  "streets": {
+    "file": "layers/streets.zip",
+    "id_column": "StreetID",
+    "label": "street segments",
+    "source": "street_segments.zip"
+  },
+  "polygons": {
+    "file": "layers/polygons.zip",
+    "id_column": "polygon_id",
+    "label": "polygons (dpm2)",
+    "source": "tpolygons_dpm2.zip"
+  },
+  "points": {
+    "lon": "Longitude",
+    "lat": "Latitude",
+    "date": "LogDttm"
+  }
+}

@@ -1,0 +1,19 @@
+DotCraft
+Copyright (c) 2026 DotCraft contributors
+
+Licensed under either of the Apache License, Version 2.0 (LICENSE-APACHE)
+or the MIT license (LICENSE-MIT), at your option.
+
+`xtask/src/layers.rs` is adapted from RCraft (nu-stats/rcraft), another
+project of the same authors, under the same two licences.
+
+The test data in `fixtures/` and the data written by `dotcraft-testdata` are
+made up and released under CC0 1.0. They describe no real streets, places or
+people.
+
+`crates/io/src/unpack/bzip2.rs` is the bzip2 decoder of RCraft
+(`crates/rdata/src/unpack/bunzip.rs`, nu-stats/rcraft), itself ported from
+Husky Explorer's, rewritten to decode one block at a time. The design of
+`crates/io/src/unpack/` follows RCraft's `crates/rdata/src/unpack/`. The files
+in `crates/io/fixtures/unpack/` are copied from RCraft. All are by the same
+authors, under the same two licences.
