@@ -10,3 +10,6 @@ your computer and never uploaded.
 
 This repository holds only the built page and Milwaukee's two public layers
 (street segments and dpm2 polygons). It is rebuilt from the DotCraft source.
+
+What DotCraft does, what can be installed and how to install it on a Mac:
+https://nu-stats.github.io/dotcraft-web/dotcraft-features.pdf
